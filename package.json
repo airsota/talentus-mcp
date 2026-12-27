@@ -1,0 +1,28 @@
+{
+  "name": "talentus-mcp",
+  "version": "0.1.0",
+  "description": "Open-source Living Memory Schema v1 CLI & MCP server for TalentUs — bring your own Claude/Cursor/Antigravity subscription and sync bidirectionally via Scoped PAT.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "talentus-mcp": "./bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/airsota/talentus-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "living-memory",
+    "talentus",
+    "career-agent",
+    "markdown-sync"
+  ],
+  "scripts": {
+    "test": "node --test tests/run_tests.mjs"
+  }
+}
